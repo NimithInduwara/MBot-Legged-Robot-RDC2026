@@ -1,8 +1,10 @@
-# RUNNER-4: Legged Competition Robot
+# MBot: Legged Competition Robot
 
 An eight-legged robot built for the EN2533 Robotics Design Competition module at the University of Moratuwa. It walks on Klann-linkage legs, follows lines, maps a grid, finds a coloured ball and picks it up.
 
-![RUNNER-4 during the build](images/robot_build.jpg)
+![MBot v2](images/mbot-v2.jpg)
+
+This repository covers MBot v2, the second version of the robot.
 
 ## Features
 
@@ -11,6 +13,12 @@ An eight-legged robot built for the EN2533 Robotics Design Competition module at
 - **Grid navigation:** junction detection, gyro-held turns and mapping of a 5 × 5 point grid
 - **Ball handling:** ToF detection, two-servo gripper and colour sensing
 - **Standalone operation:** calibration and run modes from one button and a status LED
+
+## MBot v1
+
+![MBot v1](images/mbot-v1.jpg)
+
+The first version was also an eight-legged robot, with four legs per side on a Theo Jansen mechanism and an ESP32 controller. It turned out too wide, so we rebuilt it as the narrower v2.
 
 ## Repository layout
 
@@ -33,4 +41,4 @@ Calibration values and tuned settings are specific to this robot. Recalibrate on
 
 ## Credits
 
-The leg parts come from a 3D-printed Theo Jansen octopod design on PCBWay, with its base plate removed and the motor shaft hole modified. The gripper arm was built by a teammate.
+The v2 leg parts come from a 3D-printed Theo Jansen octopod design on PCBWay, with its base plate removed and the motor shaft hole modified. The gripper arm was built by a teammate.
